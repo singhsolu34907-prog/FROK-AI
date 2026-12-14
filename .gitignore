@@ -1,0 +1,21 @@
+node_modules/
+.next/
+dist/
+.env*
+!.env.example
+*.tsbuildinfo
+*.log
+*.zip
+.venv/
+.localdeps/
+.pytest_cache/
+__pycache__/
+*.pyc
+.github/modernize/
+
+# Legacy scaffolding, retained locally only
+/docs/
+/src/db/
+/drizzle.config.json
+/backend/migrations/0001_init.sql
+/.env.example

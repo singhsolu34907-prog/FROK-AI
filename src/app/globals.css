@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #101114;
+  --color-surface: #191b20;
+  --color-panel: #1e2128;
+  --color-accent: #8b5cf6;
+  --color-accent-soft: #a78bfa;
+  --color-mint: #5eead4;
+  --color-fog: #f8fafc;
+  --color-muted: #9ca3af;
+  --color-line: rgba(248, 250, 252, 0.08);
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #101114;
+  color: #f8fafc;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(139, 92, 246, 0.45);
+  color: #f8fafc;
+}
+
+.fork-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.fork-scroll::-webkit-scrollbar-thumb {
+  background: rgba(248, 250, 252, 0.12);
+  border-radius: 999px;
+}
+
+@keyframes fork-pulse {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.45;
+  }
+}
+.fork-pulse {
+  animation: fork-pulse 1.6s ease-in-out infinite;
+}

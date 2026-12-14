@@ -1,0 +1,4 @@
+.env
+.localdeps/
+.venv/
+__pycache__/
